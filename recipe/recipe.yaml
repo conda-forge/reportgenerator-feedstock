@@ -1,5 +1,5 @@
 context:
-  version: "5.6.1"
+  version: "5.6.2"
 
 package:
   name: reportgenerator
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/danielpalme/reportgenerator/archive/v${{ version }}.tar.gz
-  sha256: 3044aa947871f526f6a3c7197389c805e435a008f56803f920f01919d975c4be
+  sha256: 64fbbc587ed7b23a03cb5d903a02aeecce923fb6125e0891a690d49904a3981c
 
 build:
   number: 0
